@@ -1,8 +1,8 @@
 #bot.py
 
 ##########################
-#Owner:- @Abhinavinaman
-# Join :- t.me/navdish_ff_store
+#Owner:- @kaiz3n1
+# Join :- https://t.me/pvtphase
 ############################
 import logging
 import json
@@ -20,10 +20,10 @@ from telegram.constants import ParseMode
 from telegram.error import BadRequest
 
 #Details Like Bot Token Nigaas 
-BOT_TOKEN = "8365978589:AAEvyB6wgtMkN-wlRASu1JpUJRswjMtLidQ" #add your bot token 
-ADMIN_ID = 6080469761 #change it and add your id
-DEV_CHANNEL_URL = "https://t.me/navdishmehra" #change it your username 
-HYPERLINK_URL = "https://t.me/navdishmehra" #change it and add your youser name 
+BOT_TOKEN = "8974506990:AAFLZi-L3z9y_t3uqtAopG3Tw6dMnBL_hQo" #add your bot token 
+ADMIN_ID = 8646143770 #change it and add your id
+DEV_CHANNEL_URL = "https://t.me/pvtphase" #change it your username 
+HYPERLINK_URL = "https://t.me/pvtphase" #change it and add your youser name 
 USERS_FILE = 'users.json' #do not change it 
 CODES_FILE = 'codes.json'#do not change it aslo 
 FREE_MINUTES = 60 #i set to 60 minutes you can change it 
@@ -50,7 +50,7 @@ STRIPE_V2_API = "http://fromdeepweb.gamer.gd/api.php?lista="
 SHOPIFY_V1_API = "https://autoshopify-dark.sevalla.app/index.php"
 SHOPIFY_V2_API = "https://auto-shopify-6cz4.onrender.com/index.php"
 BIN_LOOKUP_API = "https://lookup.binlist.net/" #I Add This You Can Remove 
-#CopyRight By @Abhinavinaman
+#CopyRight By @@kaiz3n1
 #Only Use This Api When Others Api Dose Not Work Okayy 
 
 #API_URL = "http://194.238.22.129:8080/b3?cc="
@@ -123,7 +123,7 @@ async def get_bin_info(bin_num):
     except Exception as e: logger.error(f"BIN lookup failed for {bin_num}: {e}")
     return {"info": "N/A", "bank": "N/A", "country": "N/A"}
 
-#@Abhinavinaman
+#@kaiz3n1
 async def start_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
     user = update.effective_user
     if str(user.id) not in load_data(USERS_FILE):
@@ -205,7 +205,7 @@ async def handle_cc_check(update: Update, context: ContextTypes.DEFAULT_TYPE, ga
         f"[↯] 𝘾𝘼𝙍𝘿 𝘾𝙃𝙀𝘾𝙆 𝙎𝙏𝘼𝙏𝙐𝙎\n\n"
         f"[↯] 𝙎𝙩𝙖𝙩𝙪𝙨 ↯ 𝙋𝙧𝙤𝙘𝙚𝙨𝙨𝙞𝙣𝙜 %s\n"
         f"[↯] 𝙂𝘼𝙏𝙀 ↯ {gateway_name.upper()}\n"
-        f"[↯] 𝘿𝙀𝙑   ↯ @Abhinavinaman\n"
+        f"[↯] 𝘿𝙀𝙑   ↯ @@kaiz3n1\n"
         f"━━━━━━━━━━━━━━━━━━━"
     )
     processing_msg = await update.message.reply_text(base_text % processing_frames[0])
@@ -327,5 +327,5 @@ def setup_handlers(application: Application):
     application.add_handler(CallbackQueryHandler(button_handler))
 
 
-#All Code By @Abhinavinaman
+#All Code By @kaiz3n1
 
