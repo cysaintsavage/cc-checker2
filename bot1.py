@@ -258,7 +258,7 @@ async def handle_cc_check(update: Update, context: ContextTypes.DEFAULT_TYPE, ga
             f"{hyper('»')} 𝙋𝙧𝙤𝙭𝙮: `{proxy_to_use}` • `{proxy_status}`\n"
             f"{hyper('»')} 𝙏𝙞𝙢𝙚: `{time_taken}`\n"
             f"{hyper('»')} 𝘾𝙝𝙚𝙘𝙠𝙚𝙙 𝘽𝙮: {update.effective_user.first_name}\n"
-            f"{hyper('»')} 𝘽𝙤𝙩 𝘽𝙮: @Abhinavinaman"
+            f"{hyper('»')} 𝘽𝙤𝙩 𝘽𝙮: @kaiz3n1"
         )
         await update.message.reply_text(result_text, parse_mode='Markdown', disable_web_page_preview=True)
 
